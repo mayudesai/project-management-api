@@ -1,0 +1,5 @@
+<?php
+
+define("JWT_SECRET", "THIS_IS_MY_SUPER_SECURE_SECRET_KEY_123456");
+
+?>
